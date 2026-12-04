@@ -1,0 +1,28 @@
+{
+  "slug": "carrier-sla-freight-refund-recovery-engine",
+  "name": "Carrier SLA & Freight Refund Recovery Engine",
+  "platform": "apify",
+  "niche": "Apify Store • Logistics & Operations",
+  "pitch_summary": "Automatically cross-references carrier tracking events with order delivery promises to identify late shipments and automate freight refund claims based on deterministic SLA math.",
+  "price_display": "$79/mo",
+  "actions": [
+    "detect_sla_breach",
+    "calculate_refund_value",
+    "export_claim_evidence"
+  ],
+  "sample_payload": {
+    "tracking_number": "XYZ789012345",
+    "promised_delivery_days": 3,
+    "shipping_fee_paid": 34.2,
+    "carrier_slug": "fedex_priority",
+    "origin_zip": "90210",
+    "destination_zip": "10001",
+    "checkout_timestamp": "2023-11-15T10:30:00Z"
+  },
+  "scopes": [
+    "read_shipping_data",
+    "read_orders",
+    "write_dispute_records"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ7sNgMF8Gec0s6g39MY0p"
+}
